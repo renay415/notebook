@@ -1,0 +1,26 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F09898">
+
+    <!-- 中间图片 -->
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="195dp"
+        android:layout_height="172dp"
+        android:layout_centerInParent="true"
+        android:contentDescription="日记本Logo"
+        android:src="@drawable/note" />
+
+    <!-- 底部作者名字 -->
+    <TextView
+        android:id="@+id/tvAuthor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="~@ 陈亿佳  2023051000201"
+        android:textSize="14sp"
+        android:textColor="#8B4513"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="32dp"/>
+</RelativeLayout>

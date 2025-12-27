@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Notebook" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- 深一点的主色（状态栏默认吃它） -->
+        <item name="colorPrimaryContainer">#F09898</item>
+
+        <!-- 状态栏颜色（直接指定，最稳） -->
+        <item name="android:statusBarColor">#F09898</item>
+
+        <!-- 状态栏图标深色（浅背景必须） -->
+        <item name="android:windowLightStatusBar">true</item>   <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Notebook" parent="Base.Theme.Notebook" />
+</resources>
